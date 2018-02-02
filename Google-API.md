@@ -1,13 +1,15 @@
 **Google API tool** is an implementation of Google API in .NET.
 
-### Currently supported apis:
-  - [Google Maps Web Service APIs](https://developers.google.com/maps/documentation/#web-service-apis):
-    - [Google Maps Distance Matrix API](https://developers.google.com/maps/documentation/distance-matrix/start) - Travel time and distance for multiple destinations.
-    - [Google Maps Geocoding API](https://developers.google.com/maps/documentation/geocoding/start) - Convert between addresses and geographic coordinates.
+### Currently supported APIs:
+  - [Google Maps Web Service](https://developers.google.com/maps/documentation/#web-service-apis):
+    - [Distance Matrix](https://developers.google.com/maps/documentation/distance-matrix/start) - Travel time and distance for multiple destinations.
+    - [Geocoding](https://developers.google.com/maps/documentation/geocoding/start) - Convert between addresses and geographic coordinates.
 
 ---
 
-Example for getting the travel time and distance for driving from Paris and Berlin, avoiding highways:
+### Examples
+
+Getting the **travel time** and **distance (in meters)** for driving from Paris to Berlin, avoiding highways:
 
 ```C#
 using GM.Tools.Google.API;
